@@ -1,0 +1,364 @@
+/* ==========================================================
+   Doodle Den - Home Layout CSS (ProBoards Safe Version)
+   Author: You :)
+   Description: Soft pink layout for ProBoards Home/Forum
+   ========================================================== */
+
+html body {
+  --dd-cloud: #fef6fb;
+  --dd-rose: #ffdce9;
+  --dd-plum: #583b4f;
+  --dd-mauve: #8c6a7c;
+  --dd-petal: #ff9ecd;
+  --dd-gradient-primary: linear-gradient(90deg, #ff9ecd 0%, #ff7db8 100%);
+  --dd-shadow-soft: 0 18px 45px rgba(255, 152, 200, 0.2);
+  font-family: "Plus Jakarta Sans", "Nunito", sans-serif;
+}
+
+.dd-wrapper {
+  background: radial-gradient(circle at top left, rgba(255, 234, 245, 0.9), transparent 55%),
+              radial-gradient(circle at top right, rgba(255, 214, 234, 0.9), transparent 50%),
+              linear-gradient(180deg, rgba(255, 240, 247, 0.92) 0%, rgba(255, 245, 249, 0.96) 100%);
+  color: var(--dd-plum);
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 48px 32px 80px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.dd-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 32px;
+  border-radius: 32px;
+  box-shadow: var(--dd-shadow-soft);
+}
+
+.dd-hero-left {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dd-hero-right {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+}
+
+.dd-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 10px 20px;
+  border-radius: 999px;
+  color: #d27bb8;
+  font-weight: 600;
+}
+
+.dd-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff8fbc;
+  display: inline-block;
+}
+
+.dd-title {
+  font-size: 36px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.dd-subtitle {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dd-mauve);
+  max-width: 520px;
+}
+
+.dd-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.dd-btn-primary {
+  color: #fff;
+  background: var(--dd-gradient-primary);
+  box-shadow: 0 15px 35px rgba(255, 125, 184, 0.35);
+}
+
+.dd-btn-primary:hover {
+  transform: translateY(1px);
+}
+
+.dd-btn-secondary {
+  color: var(--dd-plum);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #f3c1df;
+}
+
+.dd-btn-secondary:hover {
+  background: #fff;
+}
+
+.dd-btn-outline {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.dd-stats {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+
+.dd-stat {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  padding: 16px;
+  box-shadow: var(--dd-shadow-soft);
+  text-align: center;
+}
+
+.dd-stat-label {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #b87ba5;
+}
+
+.dd-stat-value {
+  margin: 10px 0 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.dd-event-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 26px;
+  padding: 24px;
+  box-shadow: var(--dd-shadow-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.dd-event-card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 180, 217, 0.35);
+  border-radius: 50%;
+  bottom: -40px;
+  left: 24px;
+  filter: blur(30px);
+}
+
+.dd-micro {
+  margin: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #d27bb8;
+}
+
+.dd-event-title {
+  margin: 12px 0 8px;
+  font-size: 20px;
+}
+
+.dd-event-copy {
+  color: var(--dd-mauve);
+  line-height: 1.6;
+}
+
+.dd-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--dd-plum);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: var(--dd-shadow-soft);
+}
+
+.dd-spotlights {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 26px;
+  padding: 24px;
+  box-shadow: var(--dd-shadow-soft);
+}
+
+.dd-spotlight-title {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: var(--dd-plum);
+}
+
+.dd-spotlight-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+  color: var(--dd-mauve);
+  font-size: 14px;
+}
+
+.dd-spotlight-list li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.dd-panel {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 32px;
+  border-radius: 32px;
+  box-shadow: var(--dd-shadow-soft);
+  margin-top: 40px;
+}
+
+.dd-panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.dd-panel-title {
+  margin: 6px 0 0;
+  font-size: 24px;
+}
+
+.dd-grid {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.dd-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.dd-card {
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: var(--dd-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border: 1px solid transparent;
+}
+
+.dd-card-pink {
+  background: linear-gradient(135deg, #ffb7d5 0%, #ffd3e7 100%);
+}
+
+.dd-card-blush {
+  background: linear-gradient(135deg, #ffcff1 0%, #ffe7f6 100%);
+}
+
+.dd-card-lilac {
+  background: linear-gradient(135deg, #ffd6ea 0%, #fff1f8 100%);
+}
+
+.dd-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.dd-card-title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.dd-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  color: var(--dd-mauve);
+  font-weight: 600;
+}
+
+.dd-card p {
+  margin: 0;
+  color: var(--dd-mauve);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.dd-banner {
+  margin-top: 48px;
+  padding: 36px 28px;
+  border-radius: 32px;
+  background: linear-gradient(90deg, #ffbee1 0%, #ffe6f4 100%);
+  text-align: center;
+  box-shadow: 0 22px 55px rgba(255, 152, 200, 0.28);
+  color: var(--dd-plum);
+}
+
+.dd-banner-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.dd-banner-copy {
+  color: var(--dd-mauve);
+  margin: 16px auto;
+  line-height: 1.6;
+  max-width: 620px;
+}
+
+@media (max-width: 720px) {
+  .dd-wrapper {
+    padding: 32px 20px 64px;
+  }
+  .dd-hero,
+  .dd-panel,
+  .dd-banner {
+    padding: 24px;
+  }
+  .dd-title {
+    font-size: 30px;
+  }
+  .dd-banner {
+    text-align: left;
+  }
+}
